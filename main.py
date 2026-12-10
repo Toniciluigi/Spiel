@@ -1,1 +1,3 @@
-print("Hallo welt")
+import pygame
+
+pygame.init()

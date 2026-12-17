@@ -1,11 +1,23 @@
 import pygame
-
 pygame.init()
 
-RESOLUTION = (1024, 768)
-pygame.display.set_mode((RESOLUTION))
+# Fenster
+RESOLUTION = (1024, 768) # Breite, Hoehe in Pixel
+fenster = pygame.display.set_mode(RESOLUTION)
 
+# Player
+player = pygame.Rect(0, 0, 100, 100)
+
+#Game loop
 while True:
-    events = pygame.event.get()
-    if len(events) > 0
-        print(events)
+    
+    # 1. Event Handler
+    event = pygame.event.get()
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            exit()
+
+    # Rendern
+    fenster.fill((255, 255, 255))
+    pygame.draw.rect(fenster, (0, 255, 200), player) 
+    pygame.display.flip()
